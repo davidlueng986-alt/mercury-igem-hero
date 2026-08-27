@@ -1,0 +1,15 @@
+{
+  "name": "mercury-igem-hero",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 4173",
+    "validate": "node scripts/validate-assets.mjs && node --check src/mercury-hero.js",
+    "dry-run": "node scripts/dry-run.mjs",
+    "simulate": "node scripts/simulate-motion.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}

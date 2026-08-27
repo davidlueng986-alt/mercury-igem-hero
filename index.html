@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A scroll-driven iGEM hero about mercury pollution, bioaccumulation and biomagnification."
+    />
+    <title>Mercury — A Persistent Current</title>
+
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="assets/fonts/newsreader-display-light.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="assets/fonts/ibm-plex-sans-regular.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="assets/fonts/ibm-plex-sans-semibold.woff2"
+      crossorigin
+    />
+    <link rel="preload" as="image" href="assets/runtime/act01-drop-compact-v3.webp" />
+    <link rel="preload" as="image" href="assets/runtime/act01-silver-surface.webp" />
+    <link rel="preload" as="image" href="assets/runtime/act02-history-bg.webp" />
+    <link rel="preload" as="image" href="assets/runtime/act03-water-far-v2.webp" />
+    <link rel="preload" as="image" href="assets/runtime/fish-hero-closed.webp" />
+    <link rel="stylesheet" href="src/mercury-hero.css" />
+
+    <!-- Pin to a tested GSAP release in production; self-host for the final iGEM build. -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="src/mercury-hero.js"></script>
+  </head>
+
+  <body>
+    <main>
+      <section
+        id="mercury-hero"
+        class="mercury-hero"
+        aria-labelledby="hero-title"
+        data-phase="descent"
+      >
+        <p class="sr-only">
+          Mercury released by human activity can be transformed into methylmercury,
+          accumulate in aquatic organisms, and increase through the food chain.
+          Ordinary cleaning or cooking does not remove mercury from fish tissue.
+        </p>
+
+        <div class="hero-stage">
+          <div class="camera-shake" aria-hidden="true">
+            <section class="scene scene--intro">
+              <div class="intro-void"></div>
+              <img
+                class="mercury-drop"
+                src="assets/runtime/act01-drop-compact-v3.webp"
+                width="571"
+                height="871"
+                alt=""
+              />
+              <div class="silver-sheet">
+                <img
+                  src="assets/runtime/act01-silver-surface.webp"
+                  width="1536"
+                  height="1024"
+                  alt=""
+                />
+              </div>
+            </section>
+
+            <section class="scene scene--history">
+              <div class="history-camera">
+                <div class="history-world">
+                  <img
+                    class="history-plate"
+                    src="assets/runtime/act02-history-bg.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+
+                  <img
+                    class="history-mid"
+                    src="assets/runtime/act02-history-mid.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+
+                  <svg
+                    class="mercury-ribbon"
+                    viewBox="0 0 2172 724"
+                    preserveAspectRatio="none"
+                    role="presentation"
+                  >
+                    <defs>
+                      <linearGradient id="silver-gradient" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0" stop-color="#59615e" />
+                        <stop offset="0.42" stop-color="#d0d2ca" />
+                        <stop offset="0.56" stop-color="#f2ead8" />
+                        <stop offset="0.72" stop-color="#8f9792" />
+                        <stop offset="1" stop-color="#4e5754" />
+                      </linearGradient>
+                    </defs>
+                    <path
+                      class="ribbon-path ribbon-path--body"
+                      d="M 44 250 C 210 90 352 414 520 246 S 824 150 982 292 S 1270 456 1445 268 S 1770 166 1908 332 S 2070 478 2140 530"
+                    />
+                    <path
+                      class="ribbon-path ribbon-path--glint"
+                      d="M 44 250 C 210 90 352 414 520 246 S 824 150 982 292 S 1270 456 1445 268 S 1770 166 1908 332 S 2070 478 2140 530"
+                    />
+                  </svg>
+
+                  <img
+                    class="history-occluders"
+                    src="assets/runtime/act02-history-occluders.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+
+                  <img
+                    class="history-smoke"
+                    src="assets/runtime/act02-history-smoke.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- Screen-space continuation: the historical silver current bends down
+                 and physically docks into the burden scale used in Act 3. -->
+            <svg
+              class="ribbon-dock"
+              viewBox="0 0 1000 1000"
+              preserveAspectRatio="none"
+              role="presentation"
+            >
+              <defs>
+                <linearGradient id="dock-silver-gradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#4e5754" />
+                  <stop offset="0.48" stop-color="#d0d2ca" />
+                  <stop offset="0.62" stop-color="#f2ead8" />
+                  <stop offset="1" stop-color="#69726f" />
+                </linearGradient>
+              </defs>
+              <path
+                class="ribbon-dock__path ribbon-dock__path--body"
+                d="M 970 510 C 926 632 832 770 667 865 C 489 956 256 954 44 954"
+              />
+              <path
+                class="ribbon-dock__path ribbon-dock__path--glint"
+                d="M 970 510 C 926 632 832 770 667 865 C 489 956 256 954 44 954"
+              />
+            </svg>
+
+            <section class="scene scene--underwater">
+              <div class="underwater-camera">
+                <div class="underwater-world">
+                  <img
+                    class="underwater-plate"
+                    src="assets/runtime/act03-water-far-v2.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+                  <img
+                    class="underwater-layer underwater-layer--mid"
+                    src="assets/runtime/act03-sediment-mid-v2.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+                  <img
+                    class="underwater-layer underwater-layer--near"
+                    src="assets/runtime/act03-plants-front-v2.webp"
+                    width="2172"
+                    height="724"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div class="underwater-light-drift"></div>
+              <div class="underwater-vignette"></div>
+              <div class="particles" data-particle-count="24"></div>
+
+              <div class="fish fish--small">
+                <div class="fish__visual">
+                  <div class="fish__art">
+                    <img
+                      class="fish__base"
+                      src="assets/runtime/fish-small.webp"
+                      width="1536"
+                      height="1024"
+                      alt=""
+                    />
+                    <div class="fish__silver-mask">
+                      <div class="fish__silver-reveal">
+                        <div class="fish__silver-fluid"></div>
+                        <img
+                          class="fish__ink-overlay"
+                          src="assets/runtime/fish-small.webp"
+                          width="1536"
+                          height="1024"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <span class="fish__transfer-pulse"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="fish fish--medium">
+                <div class="fish__visual">
+                  <div class="fish__art">
+                    <img
+                      class="fish__base fish__base--closed"
+                      src="assets/runtime/fish-medium-closed.webp"
+                      width="1536"
+                      height="1024"
+                      alt=""
+                    />
+                    <img
+                      class="fish__base fish__base--open"
+                      src="assets/runtime/fish-medium-open.webp"
+                      width="1536"
+                      height="1024"
+                      alt=""
+                    />
+                    <div class="fish__silver-mask">
+                      <div class="fish__silver-reveal">
+                        <div class="fish__silver-fluid"></div>
+                        <img
+                          class="fish__ink-overlay"
+                          src="assets/runtime/fish-medium-closed.webp"
+                          width="1536"
+                          height="1024"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <span class="fish__transfer-pulse"></span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="scene scene--table">
+              <img
+                class="table-plate"
+                src="assets/runtime/act04-table-frontal-v2.webp"
+                width="1672"
+                height="941"
+                alt=""
+              />
+              <div class="table-warmth"></div>
+              <div class="fish-contact-shadow"></div>
+            </section>
+
+            <div class="matchcut-wash"></div>
+
+            <!-- This one DOM subject survives the underwater → table match cut. -->
+            <div class="fish fish--hero matchcut-subject">
+              <div class="fish__visual">
+                <div class="fish__art">
+                  <img
+                    class="fish__base"
+                    src="assets/runtime/fish-hero-closed.webp"
+                    width="1672"
+                    height="941"
+                    alt=""
+                  />
+                  <div class="fish__silver-mask">
+                    <div class="fish__silver-reveal">
+                      <div class="fish__silver-fluid"></div>
+                      <img
+                        class="fish__ink-overlay"
+                        src="assets/runtime/fish-hero-closed.webp"
+                        width="1672"
+                        height="941"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+                  <span class="fish__transfer-pulse"></span>
+                </div>
+              </div>
+            </div>
+
+            <img
+              class="plate-front"
+              src="assets/runtime/act04-plate-front-v2.webp"
+              width="1672"
+              height="941"
+              alt=""
+            />
+
+            <div class="steam-cluster">
+              <span class="steam steam--1"></span>
+              <span class="steam steam--2"></span>
+              <span class="steam steam--3"></span>
+            </div>
+          </div>
+
+          <header class="hero-copy hero-copy--intro">
+            <p class="eyebrow">Hg · 80</p>
+            <h1 id="hero-title">A beautiful element.<br />A persistent toxin.</h1>
+          </header>
+
+          <div class="hero-copy hero-copy--history caption-rail">
+            <p class="eyebrow">Across centuries</p>
+            <p>Human industry released a current that ecosystems cannot simply erase.</p>
+          </div>
+
+          <div class="hero-copy hero-copy--underwater caption-rail">
+            <p class="eyebrow phase-label">Bioaccumulation</p>
+            <p class="phase-copy">A contaminant gathers within one organism over time.</p>
+          </div>
+
+          <div class="hero-copy hero-copy--final">
+            <p class="eyebrow">The meal changes. The mercury remains.</p>
+            <p>
+              Methylmercury accumulates in fish tissue and is not removed by ordinary
+              cleaning or cooking.
+            </p>
+            <a class="hero-cta" href="#human-health">
+              Explore effects on human health <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <aside class="burden-meter" aria-hidden="true">
+            <div class="burden-meter__meta">
+              <span><b class="burden-species">Small fish</b> · relative methylmercury burden</span>
+              <strong><span class="burden-value">0</span> / 100</strong>
+            </div>
+            <div class="burden-meter__rail">
+              <div class="burden-meter__fill"></div>
+              <i class="burden-meter__mark burden-meter__mark--small"></i>
+              <i class="burden-meter__mark burden-meter__mark--medium"></i>
+              <i class="burden-meter__mark burden-meter__mark--hero"></i>
+            </div>
+            <small>Illustrative normalized index — not chemical composition</small>
+          </aside>
+
+          <div class="chapter-index" aria-hidden="true">
+            <span class="chapter-index__number">01</span>
+            <span class="chapter-index__rule"></span>
+            <span class="chapter-index__name">Descent</span>
+          </div>
+
+          <div class="scroll-cue" aria-hidden="true">
+            <span>Scroll to follow the current</span>
+            <i></i>
+          </div>
+        </div>
+      </section>
+
+      <section id="human-health" class="after-hero" aria-labelledby="health-heading">
+        <p class="eyebrow">Next chapter</p>
+        <h2 id="health-heading">How mercury reaches the nervous system</h2>
+        <p>Replace this hand-off section with the next chapter of your iGEM wiki.</p>
+      </section>
+    </main>
+
+    <noscript>
+      <p class="noscript-note">
+        This visual story requires JavaScript. Mercury can accumulate in aquatic food
+        webs and ordinary cooking does not remove it from fish tissue.
+      </p>
+    </noscript>
+  </body>
+</html>

@@ -1,0 +1,229 @@
+{
+  "version": "V3",
+  "intent": "drop → suspended settle → optical push-in → silver field; no impact event",
+  "timings": {
+    "fallStart": 0,
+    "fallEnd": 1.58,
+    "settleEnd": 1.86,
+    "diveEnd": 3.18,
+    "sheetStart": 2.48,
+    "sheetEnd": 3.2,
+    "dropFadeStart": 2.72,
+    "dropFadeEnd": 3.06,
+    "copyStart": 2.94,
+    "copyEnd": 3.66
+  },
+  "frames": [
+    {
+      "time": 0,
+      "yVh": -28,
+      "xVw": 0,
+      "rotation": -1.2,
+      "scale": 0.56,
+      "scaleX": 0.56,
+      "scaleY": 0.56,
+      "dropOpacity": 0,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 0.24,
+      "yVh": -27.103,
+      "xVw": 0.011,
+      "rotation": -1.175,
+      "scale": 0.565,
+      "scaleX": 0.565,
+      "scaleY": 0.565,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 0.6,
+      "yVh": -13.981,
+      "xVw": 0.175,
+      "rotation": -0.806,
+      "scale": 0.639,
+      "scaleX": 0.639,
+      "scaleY": 0.639,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 1,
+      "yVh": 23.337,
+      "xVw": 0.642,
+      "rotation": 0.244,
+      "scale": 0.849,
+      "scaleX": 0.849,
+      "scaleY": 0.849,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 1.4,
+      "yVh": 35.621,
+      "xVw": 0.795,
+      "rotation": 0.589,
+      "scale": 0.918,
+      "scaleX": 0.918,
+      "scaleY": 0.918,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 1.58,
+      "yVh": 36,
+      "xVw": 0.8,
+      "rotation": 0.6,
+      "scale": 0.92,
+      "scaleX": 0.92,
+      "scaleY": 0.92,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 1.72,
+      "yVh": 36.5,
+      "xVw": 0.4,
+      "rotation": 0.3,
+      "scale": 0.96,
+      "scaleX": 0.96,
+      "scaleY": 0.96,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 1.86,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 1,
+      "scaleX": 1,
+      "scaleY": 1,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 2.2,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 1.269,
+      "scaleX": 1.269,
+      "scaleY": 1.269,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 2.48,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 6.092,
+      "scaleX": 6.092,
+      "scaleY": 6.092,
+      "dropOpacity": 1,
+      "sheetOpacity": 0,
+      "copyOpacity": 0
+    },
+    {
+      "time": 2.72,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 15.551,
+      "scaleX": 15.551,
+      "scaleY": 15.551,
+      "dropOpacity": 1,
+      "sheetOpacity": 0.704,
+      "copyOpacity": 0
+    },
+    {
+      "time": 2.94,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 16.406,
+      "scaleX": 16.406,
+      "scaleY": 16.406,
+      "dropOpacity": 0.125,
+      "sheetOpacity": 0.953,
+      "copyOpacity": 0
+    },
+    {
+      "time": 3.06,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 16.473,
+      "scaleX": 16.473,
+      "scaleY": 16.473,
+      "dropOpacity": 0,
+      "sheetOpacity": 0.993,
+      "copyOpacity": 0.421
+    },
+    {
+      "time": 3.18,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 16.5,
+      "scaleX": 16.5,
+      "scaleY": 16.5,
+      "dropOpacity": 0,
+      "sheetOpacity": 1,
+      "copyOpacity": 0.704
+    },
+    {
+      "time": 3.66,
+      "yVh": 37,
+      "xVw": 0,
+      "rotation": 0,
+      "scale": 16.5,
+      "scaleX": 16.5,
+      "scaleY": 16.5,
+      "dropOpacity": 0,
+      "sheetOpacity": 1,
+      "copyOpacity": 1
+    }
+  ],
+  "assertions": [
+    {
+      "name": "arrival_is_between_1_and_2_seconds",
+      "pass": true
+    },
+    {
+      "name": "no_collision_squash_or_bounce",
+      "pass": true
+    },
+    {
+      "name": "settle_has_zero_velocity_ease_at_both_ends",
+      "pass": true,
+      "evidence": "power2.inOut → sine.inOut → expo.inOut all meet at near-zero endpoint velocity"
+    },
+    {
+      "name": "drop_covers_desktop_before_fade",
+      "pass": true,
+      "evidence": "2187px visible width at fade start"
+    },
+    {
+      "name": "silver_surface_is_established_before_copy",
+      "pass": true,
+      "evidence": "0.953 opacity when copy starts"
+    },
+    {
+      "name": "camera_dive_is_not_a_cut",
+      "pass": true,
+      "evidence": "1.32s continuous push-in"
+    }
+  ],
+  "verdict": "PASS"
+}
